@@ -6,6 +6,7 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/Cityboy74?style=for-the-badge&logo=github&color=0078D4)](https://github.com/Cityboy74?tab=followers)
 [![GitHub Stars](https://img.shields.io/github/stars/Cityboy74?style=for-the-badge&logo=github&color=gold)](https://github.com/Cityboy74?tab=repositories)
+![Profile Views](https://komarev.com/ghpvc/?username=Cityboy74&style=for-the-badge&color=brightgreen&label=PROFILE+VIEWS)
 
 </div>
 
