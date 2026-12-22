@@ -1,10 +1,8 @@
 <div align="center">
 
-# CITYBOY
+<img src="cityboy-banner.png" width="100%" alt="CITYBOY - TargetCarLPR and MAXI Project">
 
-### Software & Game Mod Developer
-
-🇭🇺 Hungary
+<br>
 
 [![GitHub followers](https://img.shields.io/github/followers/Cityboy74?style=for-the-badge&logo=github&color=0078D4)](https://github.com/Cityboy74?tab=followers)
 [![GitHub Stars](https://img.shields.io/github/stars/Cityboy74?style=for-the-badge&logo=github&color=gold)](https://github.com/Cityboy74?tab=repositories)
